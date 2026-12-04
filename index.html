@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small concept page for Deskora, a help desk project.">
+  <title>Deskora | Support made clearer</title>
+  <style>
+    :root { font-family: Arial, sans-serif; color: #17243d; background: #f7f9fc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(100% - 2rem, 1040px); margin-inline: auto; }
+    header { background: white; border-bottom: 1px solid #e6eaf2; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding-block: 1.1rem; }
+    .brand { color: #2944ac; font-size: 1.3rem; font-weight: 800; text-decoration: none; }
+    nav a { color: #30405f; margin-left: 1.2rem; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    .hero { padding-block: clamp(4rem, 10vw, 7rem); }
+    .eyebrow { color: #2944ac; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { max-width: 720px; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.08; margin: .75rem 0 1rem; }
+    .hero p { max-width: 600px; color: #52607a; font-size: 1.15rem; line-height: 1.65; }
+    .button { display: inline-block; padding: .85rem 1.2rem; border-radius: .7rem; background: #2944ac; color: white; font-weight: 700; text-decoration: none; }
+    .button:hover, .button:focus-visible { background: #1a307f; }
+    footer { border-top: 1px solid #e6eaf2; padding-block: 1.5rem; color: #52607a; }
+    @media (max-width: 580px) { .topbar { align-items: flex-start; gap: 1rem; flex-direction: column; } nav a { margin: 0 1rem 0 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top">Deskora</a>
+      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="eyebrow">Student concept page</div>
+      <h1 id="hero-title">Support should be easy to follow.</h1>
+      <p>Deskora is a help desk project idea for companies and their customers. It brings support requests and replies into one clear place.</p>
+      <a class="button" href="#about">Learn about the idea</a>
+    </section>
+    <section id="about" class="wrap" aria-labelledby="about-title">
+      <h2 id="about-title">About this page</h2>
+      <p>This small web page was built as a Week 2 Git practice project.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Deskora concept page · Week 2 practice</div></footer>
+</body>
+</html>
