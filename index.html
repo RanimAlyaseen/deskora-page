@@ -9,6 +9,8 @@
     :root { font-family: Arial, sans-serif; color: #17243d; background: #f7f9fc; }
     * { box-sizing: border-box; }
     body { margin: 0; }
+    .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 2; padding: .7rem 1rem; background: #17243d; color: white; border-radius: .4rem; }
+    .skip-link:focus { top: 1rem; }
     .wrap { width: min(100% - 2rem, 1040px); margin-inline: auto; }
     header { background: white; border-bottom: 1px solid #e6eaf2; }
     .topbar { display: flex; align-items: center; justify-content: space-between; padding-block: 1.1rem; }
@@ -38,6 +40,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <header>
     <div class="wrap topbar">
       <a class="brand" href="#top">Deskora</a>
