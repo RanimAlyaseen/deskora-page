@@ -28,8 +28,11 @@
     .card { background: white; border: 1px solid #e6eaf2; border-radius: 1rem; padding: 1.5rem; }
     .card h3 { margin-top: 0; }
     .card p { color: #52607a; line-height: 1.6; }
+    .steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 0; margin-top: 1.8rem; list-style: none; }
+    .steps li { position: relative; padding: 3.5rem 1.2rem 1.2rem; border: 1px solid #e6eaf2; border-radius: 1rem; background: white; line-height: 1.5; }
+    .steps li::before { counter-increment: step; content: counter(step); position: absolute; top: 1rem; left: 1.2rem; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: #e9edff; color: #2944ac; font-weight: 800; }
     footer { border-top: 1px solid #e6eaf2; padding-block: 1.5rem; color: #52607a; }
-    @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .cards, .steps { grid-template-columns: 1fr; } }
     @media (max-width: 580px) { .topbar { align-items: flex-start; gap: 1rem; flex-direction: column; } nav a { margin: 0 1rem 0 0; } }
   </style>
 </head>
@@ -37,7 +40,7 @@
   <header>
     <div class="wrap topbar">
       <a class="brand" href="#top">Deskora</a>
-      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#features">Features</a><a href="#about">About</a></nav>
+      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#features">Features</a><a href="#steps">Steps</a><a href="#about">About</a></nav>
     </div>
   </header>
   <main id="top">
@@ -55,6 +58,16 @@
         <article class="card"><h3>See the inbox</h3><p>A support agent can find new tickets and choose what to handle next.</p></article>
         <article class="card"><h3>Follow the reply</h3><p>The customer receives the agent's answer and can refer to the ticket later.</p></article>
       </div>
+    </section>
+    <section id="steps" class="section wrap" aria-labelledby="steps-title">
+      <h2 id="steps-title">From question to answer</h2>
+      <p class="intro">A simple example of how a customer could get help.</p>
+      <ol class="steps">
+        <li>Explain the issue.</li>
+        <li>Receive a ticket number.</li>
+        <li>Wait while an agent checks the request.</li>
+        <li>Read the agent's reply.</li>
+      </ol>
     </section>
     <section id="about" class="section wrap" aria-labelledby="about-title">
       <h2 id="about-title">About this page</h2>
